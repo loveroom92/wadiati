@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wadiati – Coffre de volontés</title>
+<meta name="description" content="Wadiati réunit vos volontés, vos dettes, vos biens et un message vidéo, puis les transmet à vos personnes de confiance le moment venu.">
+<meta property="og:title" content="Wadiati – وديعتي">
+<meta property="og:description" content="Ce que vos proches devront savoir, rangé au même endroit.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wadiati.com/">
+<link rel="canonical" href="https://wadiati.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314213D'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' text-anchor='middle' fill='%23E0B45A'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213D;--paper:#FFFFFF;--bone:#F2EFE6;--brass:#E0B45A;--ochre:#8A5A00;--muted:#4B5568;--rule:#D5D8DE;--soft:#D5DAE5}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans','IBM Plex Sans Arabic',system-ui,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+.serif{font-family:Newsreader,'IBM Plex Sans Arabic',Georgia,serif;font-weight:500}
+.mono{font-family:'IBM Plex Mono','IBM Plex Sans Arabic',monospace;font-weight:500}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+
+.top{background:var(--ink);color:var(--bone)}
+.top .wrap{padding-top:20px;padding-bottom:72px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-bottom:56px}
+.brand{display:flex;align-items:baseline;gap:12px}
+.brand .serif{font-size:28px}
+.brand [lang=ar]{font-size:20px;color:var(--brass)}
+.langs{display:flex;gap:8px}
+.langs button{min-width:56px;height:44px;padding:0 12px;border-radius:2px;border:1px solid var(--brass);background:transparent;color:var(--bone);font:500 14px 'IBM Plex Sans','IBM Plex Sans Arabic',sans-serif;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--brass);color:var(--ink)}
+.hero{max-width:760px;display:flex;flex-direction:column;gap:24px}
+.label{font-size:13px;letter-spacing:1.5px;color:var(--brass)}
+[dir=rtl] .label{letter-spacing:0;font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;font-size:15px}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.12}
+.intro{font-size:18px;color:var(--soft)}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:20px;padding-top:8px}
+.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:32px;min-height:56px;padding:0 22px;border-radius:2px;background:var(--brass);color:var(--ink);font-weight:600;font-size:17px;text-decoration:none}
+.cta:hover{background:#EBC578}
+.note{font-size:14px;line-height:1.5;color:#B9C0CF;max-width:380px}
+
+section.wrap{padding-top:72px;padding-bottom:24px}
+h2{font-size:36px;line-height:1.2}
+.items{display:flex;flex-wrap:wrap;gap:0 32px;border-top:2px solid var(--ink);margin-top:28px}
+.item{flex:1 1 220px;display:flex;flex-direction:column;gap:8px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.num{font-size:13px;color:var(--ochre)}
+.item h3{font-size:24px;line-height:1.25}
+.item p{font-size:15px;line-height:1.55;color:var(--muted)}
+
+.how{display:flex;flex-wrap:wrap;gap:28px 64px;padding-top:48px!important;padding-bottom:72px!important}
+.how h2{flex:1 1 280px}
+.steps{flex:999 1 480px;min-width:0;margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.steps li{display:flex;gap:20px;padding:18px 0;border-bottom:1px solid var(--rule);line-height:27px}
+.steps .num{line-height:27px}
+
+.end{background:var(--ink);color:var(--bone)}
+.end .wrap{padding-top:64px;padding-bottom:64px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+.end h2{font-size:clamp(30px,4.5vw,44px);max-width:640px}
+
+footer.wrap{padding-top:28px;padding-bottom:40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <div class="brand">
+        <span class="serif">Wadiati</span>
+        <span lang="ar">وديعتي</span>
+      </div>
+      <div class="langs" role="group" aria-label="Langue / اللغة / Language">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="ar" aria-pressed="false" lang="ar">عربي</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+    <div class="hero">
+      <div class="label mono" data-t="label">COFFRE DE VOLONTÉS · BIENTÔT DISPONIBLE</div>
+      <h1 class="serif" data-t="titre">Ce que vos proches devront savoir, rangé au même endroit.</h1>
+      <p class="intro" data-t="intro">Vos volontés, vos dettes, ce qu'on vous doit, vos biens et un message vidéo. Transmis à vos personnes de confiance, seulement le moment venu.</p>
+      <div class="actions">
+        <a class="cta" data-mail href="mailto:contact@wadiati.com?subject=Wadiati%20%3A%20me%20pr%C3%A9venir%20%C3%A0%20l%27ouverture"><span data-t="cta">Me prévenir à l'ouverture</span><span aria-hidden="true" data-arrow>→</span></a>
+        <span class="note" data-t="mention">Wadiati n'est pas un testament légal. Il aide vos proches à retrouver vos volontés et vos documents.</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="wrap">
+    <h2 class="serif" data-t="rangeTitre">Ce que vous y rangez</h2>
+    <div class="items">
+      <div class="item"><span class="num mono">01</span><h3 class="serif" data-t="r1t">Vos volontés</h3><p data-t="r1p">Ce que vous souhaitez pour vos funérailles, vos proches et vos affaires.</p></div>
+      <div class="item"><span class="num mono">02</span><h3 class="serif" data-t="r2t">Dettes et créances</h3><p data-t="r2p">Ce que vous devez et ce qu'on vous doit, avec les preuves.</p></div>
+      <div class="item"><span class="num mono">03</span><h3 class="serif" data-t="r3t">Biens et documents</h3><p data-t="r3p">Où se trouvent vos biens, vos papiers et vos comptes.</p></div>
+      <div class="item"><span class="num mono">04</span><h3 class="serif" data-t="r4t">Un message vidéo</h3><p data-t="r4p">Vos mots, pour ceux qui restent.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap how">
+    <h2 class="serif" data-t="ouvreTitre">Comment le coffre s'ouvre</h2>
+    <ol class="steps">
+      <li><span class="num mono">01</span><span data-t="e1">De temps en temps, vous confirmez que tout va bien. Un appui suffit.</span></li>
+      <li><span class="num mono">02</span><span data-t="e2">Sans réponse, nous vous relançons par e-mail, SMS et WhatsApp pendant trois semaines.</span></li>
+      <li><span class="num mono">03</span><span data-t="e3">Vos quatre personnes de confiance reçoivent alors une question, sans voir le contenu.</span></li>
+      <li><span class="num mono">04</span><span data-t="e4">Le coffre s'ouvre seulement si deux d'entre elles confirment le décès.</span></li>
+    </ol>
+  </section>
+
+  <section class="end">
+    <div class="wrap">
+      <h2 class="serif" data-t="fin">Mettez de l'ordre aujourd'hui, pour eux.</h2>
+      <a class="cta" data-mail href="mailto:contact@wadiati.com?subject=Wadiati%20%3A%20me%20pr%C3%A9venir%20%C3%A0%20l%27ouverture"><span data-t="cta">Me prévenir à l'ouverture</span><span aria-hidden="true" data-arrow>→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span class="mono" dir="ltr">wadiati.com</span>
+  <span data-t="mention">Wadiati n'est pas un testament légal. Il aide vos proches à retrouver vos volontés et vos documents.</span>
+</footer>
+
+<script>
+(function () {
+  var T = {
+    fr: {
+      doc: 'Wadiati – Coffre de volontés', sujet: "Wadiati : me prévenir à l'ouverture",
+      label: 'COFFRE DE VOLONTÉS · BIENTÔT DISPONIBLE',
+      titre: 'Ce que vos proches devront savoir, rangé au même endroit.',
+      intro: "Vos volontés, vos dettes, ce qu'on vous doit, vos biens et un message vidéo. Transmis à vos personnes de confiance, seulement le moment venu.",
+      cta: "Me prévenir à l'ouverture",
+      mention: "Wadiati n'est pas un testament légal. Il aide vos proches à retrouver vos volontés et vos documents.",
+      rangeTitre: 'Ce que vous y rangez', ouvreTitre: "Comment le coffre s'ouvre", fin: "Mettez de l'ordre aujourd'hui, pour eux.",
+      r1t: 'Vos volontés', r1p: 'Ce que vous souhaitez pour vos funérailles, vos proches et vos affaires.',
+      r2t: 'Dettes et créances', r2p: "Ce que vous devez et ce qu'on vous doit, avec les preuves.",
+      r3t: 'Biens et documents', r3p: 'Où se trouvent vos biens, vos papiers et vos comptes.',
+      r4t: 'Un message vidéo', r4p: 'Vos mots, pour ceux qui restent.',
+      e1: 'De temps en temps, vous confirmez que tout va bien. Un appui suffit.',
+      e2: 'Sans réponse, nous vous relançons par e-mail, SMS et WhatsApp pendant trois semaines.',
+      e3: 'Vos quatre personnes de confiance reçoivent alors une question, sans voir le contenu.',
+      e4: "Le coffre s'ouvre seulement si deux d'entre elles confirment le décès."
+    },
+    ar: {
+      doc: 'وديعتي – خزنة الأمانات', sujet: 'وديعتي: أعلِمني عند الافتتاح',
+      label: 'خزنة الأمانات · قريباً',
+      titre: 'كل ما يحتاج أهلك إلى معرفته، محفوظ في مكان واحد.',
+      intro: 'رغباتك، ديونك، ما لك عند الناس، ممتلكاتك ورسالة مصوّرة. تصل إلى من تثق بهم، في الوقت المناسب فقط.',
+      cta: 'أعلِمني عند الافتتاح',
+      mention: 'وديعتي ليست وصية قانونية. هي تساعد أهلك على إيجاد رغباتك ووثائقك.',
+      rangeTitre: 'ماذا تحفظ فيها', ouvreTitre: 'كيف تُفتح الخزنة', fin: 'رتّب أمورك اليوم، من أجلهم.',
+      r1t: 'رغباتك', r1p: 'ما تريده لجنازتك ولأهلك ولشؤونك.',
+      r2t: 'الديون', r2p: 'ما عليك وما لك، مع الإثباتات.',
+      r3t: 'الممتلكات والوثائق', r3p: 'أين توجد ممتلكاتك وأوراقك وحساباتك.',
+      r4t: 'رسالة مصوّرة', r4p: 'كلماتك لمن تتركهم بعدك.',
+      e1: 'من حين لآخر تؤكّد أنك بخير. ضغطة واحدة تكفي.',
+      e2: 'إن لم تُجب، نذكّرك عبر البريد الإلكتروني والرسائل النصية وواتساب لمدة ثلاثة أسابيع.',
+      e3: 'بعدها يتلقّى الأشخاص الأربعة الذين تثق بهم سؤالاً، دون أن يروا المحتوى.',
+      e4: 'لا تُفتح الخزنة إلا إذا أكّد اثنان منهم الوفاة.'
+    },
+    en: {
+      doc: 'Wadiati – A vault for your wishes', sujet: 'Wadiati: notify me at launch',
+      label: 'A VAULT FOR YOUR WISHES · COMING SOON',
+      titre: 'Everything your family will need to know, kept in one place.',
+      intro: 'Your wishes, your debts, what you are owed, your belongings and a video message. Passed on to the people you trust, only when the time comes.',
+      cta: 'Notify me at launch',
+      mention: 'Wadiati is not a legal will. It helps your family find your wishes and your documents.',
+      rangeTitre: 'What you keep in it', ouvreTitre: 'How the vault opens', fin: 'Put things in order today, for them.',
+      r1t: 'Your wishes', r1p: 'What you want for your funeral, your family and your affairs.',
+      r2t: 'Debts', r2p: 'What you owe and what you are owed, with the proof.',
+      r3t: 'Belongings and documents', r3p: 'Where your belongings, papers and accounts are.',
+      r4t: 'A video message', r4p: 'Your words, for those you leave behind.',
+      e1: 'Every so often, you confirm that all is well. One tap is enough.',
+      e2: 'If you do not answer, we remind you by email, SMS and WhatsApp for three weeks.',
+      e3: 'Your four trusted people then receive a question, without seeing the content.',
+      e4: 'The vault opens only if two of them confirm the death.'
+    }
+  };
+
+  function appliquer(lang) {
+    var t = T[lang] || T.fr;
+    if (!T[lang]) lang = 'fr';
+    var rtl = lang === 'ar';
+    document.documentElement.lang = lang;
+    document.documentElement.dir = rtl ? 'rtl' : 'ltr';
+    document.title = t.doc;
+    document.querySelectorAll('[data-t]').forEach(function (el) {
+      var cle = el.getAttribute('data-t');
+      if (t[cle]) el.textContent = t[cle];
+    });
+    document.querySelectorAll('[data-arrow]').forEach(function (el) { el.textContent = rtl ? '←' : '→'; });
+    document.querySelectorAll('[data-mail]').forEach(function (el) {
+      el.href = 'mailto:contact@wadiati.com?subject=' + encodeURIComponent(t.sujet);
+    });
+    document.querySelectorAll('[data-lang]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false');
+    });
+    try { localStorage.setItem('wadiati-lang', lang); } catch (e) {}
+  }
+
+  var depart = null;
+  try { depart = localStorage.getItem('wadiati-lang'); } catch (e) {}
+  if (!depart) {
+    var nav = (navigator.language || 'fr').slice(0, 2).toLowerCase();
+    depart = T[nav] ? nav : 'en';
+    if (nav === 'fr') depart = 'fr';
+  }
+  if (depart !== 'fr') appliquer(depart);
+
+  document.querySelectorAll('[data-lang]').forEach(function (b) {
+    b.addEventListener('click', function () { appliquer(b.getAttribute('data-lang')); });
+  });
+})();
+</script>
+</body>
+</html>
